@@ -1,4 +1,4 @@
-## ProjectiEEW wikiへようこそ！
+ProjectiEEW wikiへようこそ！
 ここではProjectiEEWについて事細かに解説します。
 
 # 使い方
