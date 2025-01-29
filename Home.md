@@ -1,1 +1,9 @@
-Welcome to the ProjectiEEW wiki!
+## ProjectiEEW wikiへようこそ！
+ここではProjectiEEWについて事細かに解説します。
+
+# 使い方
+最新のダウンロードページでiEEW〇〇.zipをダウンロードし、解凍します。ファイルアプリで該当ファイルを選択し、インストールします。
+ホーム画面に追加し、実行して下さい。
+
+#ご要望は
+Discussionsでお尋ねください。なんでも大歓迎です。
